@@ -1,0 +1,55 @@
+{
+  "name": "mcp-requester",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local, causal project-to-project Request → Response → Report, through MCP and CLI.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0 <25"
+  },
+  "bin": {
+    "requester": "dist/cli.js",
+    "requester-mcp": "dist/mcp.js"
+  },
+  "scripts": {
+    "preflight": "node scripts/preflight.mjs",
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.adapters.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.adapters.json --noEmit",
+    "test": "node scripts/run-tests.mjs",
+    "test:core": "node scripts/run-tests.mjs --core",
+    "verify": "npm run build && npm test && node dist/scripts/verify-package.js",
+    "sample:init": "node dist/scripts/init-sample.js",
+    "demo": "node dist/scripts/demo.js",
+    "doctor": "node dist/scripts/doctor.js",
+    "bootstrap": "node dist/scripts/bootstrap.js",
+    "admin": "node dist/scripts/admin.js",
+    "backup": "node dist/scripts/backup.js",
+    "restore": "node dist/scripts/restore.js",
+    "migrate": "node dist/scripts/migrate.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.3.1",
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3"
+  },
+  "files": [
+    "dist",
+    "sql",
+    "skills",
+    "samples/projects.json",
+    "samples/request.json",
+    "samples/host-config.example.json",
+    "samples/codex",
+    "docs",
+    "README.md",
+    "AGENTS.md",
+    "START-HERE.md",
+    "runtime-policy.json",
+    "scripts/preflight.mjs"
+  ],
+  "license": "SEE LICENSE IN LICENSE"
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "requester-repo-a": {
+      "command": "node",
+      "args": [
+        "--env-file=C:/local-data/requester/repo-a.env",
+        "C:/projects/mcp-requester/dist/mcp.js"
+      ]
+    }
+  }
+}

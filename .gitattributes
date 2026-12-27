@@ -1,0 +1,2 @@
+# Preserve migration-checksum and script bytes across Windows and POSIX checkouts.
+* text=auto eol=lf

@@ -1,0 +1,14 @@
+[
+  {
+    "projectId": "repo-a",
+    "displayName": "Synthetic Repo A"
+  },
+  {
+    "projectId": "repo-b",
+    "displayName": "Synthetic Repo B"
+  },
+  {
+    "projectId": "repo-c",
+    "displayName": "Synthetic Repo C"
+  }
+]

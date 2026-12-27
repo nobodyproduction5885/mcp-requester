@@ -1,0 +1,8 @@
+{
+  "targetProjectId": "repo-b",
+  "subject": "Preserve source identifiers",
+  "body": "The consumer needs stable source identifiers across repeated exports. Please describe the supported approach.",
+  "urgency": "normal",
+  "refs": [],
+  "idempotencyKey": "sample:source-identifiers:1"
+}
