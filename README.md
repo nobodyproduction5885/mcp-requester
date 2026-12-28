@@ -1,24 +1,37 @@
 # MCP Requester
 
-Track requests, responses and reports between local projects.
+**Developer tool** · Source under review
 
-## Source overview
+Track structured requests, responses and reports between local projects.
 
-The workspace includes `src/`, `tests/`.
+[Current scope](docs/STATUS.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
-See `package.json` for dependencies and toolchain settings.
+## Try a small example
 
-This source snapshot is under review. Some assets, datasets and local configuration may be absent. The checks below cover selected components. Full runtime behavior remains unverified.
+Start with [`samples/projects.json`](samples/projects.json).
 
-## Local data
+Trace one request through a sample project, response and report. Check the project identity at each step. The packaged release also expects separate skills, compiled outputs and operator documents.
 
-Keep personal workspaces, browser profiles, credentials, backups and exports outside this checkout. Use fictional test inputs. Review changes in a separate copy before sharing. Ignore rules cannot protect tracked files.
+## Scope and data
 
+This project specifies Node 24 and SQLite 3.51.3 or later. The full release check also requires skill and contract files outside this snapshot.
 
-## Source checks
+Use fictional inputs in a separate workspace. Keep credentials, personal data, exports and backups outside the checkout.
 
-- Install dependencies with npm ci --ignore-scripts and run npm run build.
+## Check the source
+
+Use Node 24.18 or a compatible later 24.x release and npm. See [package scripts](package.json) for the available checks. Start in a clean checkout at the repository root.
+
+```sh
+npm ci --ignore-scripts
+npm run build
+npm run test:core
+```
+
+For a source check, build first and run the core tests. The full release verifier expects a separate release layout.
+
+These checks cover selected components. See [validation boundaries](docs/STATUS.md) before using the results to assess a release.
 
 ## License
 
-Source-available evaluation. See the root license file for the applicable terms. Third-party material retains its own terms.
+[Source-available evaluation](LICENSE) applies to the original project material. Third-party components retain their own terms.
