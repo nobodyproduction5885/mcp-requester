@@ -24,9 +24,10 @@ Use Node 24.18 or a compatible later 24.x release and npm. See [package scripts]
 
 ```sh
 npm ci --ignore-scripts
-npm run build
-npm run test:core
+npm run check:public
 ```
+
+Builds the core and adapters and runs the core suite with disposable SQLite fixtures. Host integration, release layout and native qualification remain separate. This command uses the checked-out source and its declared dependencies. It needs no additional repository access.
 
 For a source check, build first and run the core tests. The full release verifier expects a separate release layout.
 

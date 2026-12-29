@@ -12,6 +12,7 @@
     "requester-mcp": "dist/mcp.js"
   },
   "scripts": {
+    "check:public": "npm run build && npm run test:core",
     "preflight": "node scripts/preflight.mjs",
     "build": "tsc -p tsconfig.json && tsc -p tsconfig.adapters.json",
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.adapters.json --noEmit",
